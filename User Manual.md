@@ -1,7 +1,7 @@
 The following manual is the series of steps one must take in order to produce the 1st, 2nd, and 3rd harmonics using the Physical Harmonic Wave Oscillator.
 
 General Steps:
-    1. Set the front of the motor base plate 91.4 cm from the front of the holder base plate
+    1. Set the front of the motor base plate 90.0 cm from the front of the holder base plate
     2. Place a sandbag on the back edge of the motor base plate and place another sandbag at the front edge of the holder base plate
     3. Re-apply tape on the holder structure if existing tape on the holder no longer sticks.
     4. Attach the given 12V power supply to an outlet and plug the cylindrical-shaped end of the power source into the cylindrical-shaped hole located on the back of the motor structure.
